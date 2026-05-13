@@ -1,13 +1,26 @@
+# 🌐 Kodata Web Scraping & Data Extraction
 
-### Scrapping
-    
-#### c est quoi airflow :
-+ planifier scraping (car les donnees doivent toujours etre a jour)\
+Projet de scraping web et traitement de données avec Python.
 
-### Extraction
-request ,BeautifulSoup
-### nettoyage donnee
-polars
-### visualisation
-matplotlib
+## Stack
 
+- Scraping : `requests`, `BeautifulSoup`
+- Orchestration : `Apache Airflow`
+- Nettoyage : `Polars`
+- Visualisation : `Matplotlib`
+
+---
+
+## Objectif
+
+- Extraire des données depuis le web
+- Nettoyer et transformer les données
+- Automatiser les tâches de scraping
+- Visualiser les résultats
+
+---
+
+## Pipeline
+
+```text
+Scraping → Extraction → Nettoyage → Visualisation
